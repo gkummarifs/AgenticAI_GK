@@ -1,0 +1,2 @@
+file,line,type,severity,tool,description
+models.py,89,Bug,Medium,ruff,Mutable default argument in function

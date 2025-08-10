@@ -1,0 +1,4 @@
+file,line,type,severity,tool,description
+utils.py,23,Security,High,bandit,`subprocess.Popen` with `shell=True`
+main.py,5,Lint,Low,ruff,Unused import `os`
+models.py,89,Bug,Medium,ruff,Mutable default argument in function
